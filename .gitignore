@@ -1,0 +1,40 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.jks
+*.p12
+
+# Frontend dependencies and builds
+node_modules/
+dist/
+.vite/
+
+# Backend builds
+target/
+*.class
+
+# Backup files
+*.bak
+*.backup
+*.backup.*
+*.auth-backup
+*.production-backup
+*backup*.jsx
+*backup*.xml
+*.before-ownership.bak
+
+# Logs
+*.log
+
+# IDE settings
+.idea/
+.vscode/
+*.iml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+*.zip

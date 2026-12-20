@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: #0b1120;
+  color: #e2e8f0;
+}
+
+button {
+  cursor: pointer;
+}
+
+input, textarea, select {
+  outline: none;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 10px;
+}
+
+/* APIForge professional UI enhancements */
+
+:root {
+  font-family: Inter, "Segoe UI", sans-serif;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  -webkit-font-smoothing: antialiased;
+}
+
+header {
+  background: linear-gradient(110deg, #101827, #17132b);
+  box-shadow: 0 4px 24px #00000020;
+}
+
+aside {
+  background: linear-gradient(180deg, #101827, #0d1422);
+}
+
+main {
+  background: radial-gradient(
+    ellipse at top right,
+    #19152e 0%,
+    #0b1120 45%
+  );
+}
+
+button {
+  cursor: pointer;
+  transition: background-color 0.2s,
+              box-shadow 0.2s,
+              opacity 0.2s;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+input, select, textarea {
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: #8b5cf6;
+  box-shadow: 0 0 0 3px #8b5cf620;
+}
+
+button:focus-visible {
+  outline: 2px solid #a78bfa;
+  outline-offset: 3px;
+}
+
+main section {
+  box-shadow: 0 8px 30px #00000018;
+}
+
+pre {
+  line-height: 1.7;
+  font-family: Consolas, monospace;
+  tab-size: 2;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #334155 #0b1120;
+}
+
+::selection {
+  background: #7c3aed;
+  color: white;
+}
